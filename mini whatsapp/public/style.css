@@ -1,0 +1,18 @@
+.chat{
+  background-color: aliceblue;
+  padding:20px;
+  border-radius: 16px;
+}
+
+*{
+  font-family: Poppins;
+}
+
+.msg{
+  background-color: dodgerblue;
+  color:white;
+}
+
+body{
+  margin-left: 20px;
+}
